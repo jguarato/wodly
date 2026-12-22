@@ -1,0 +1,2976 @@
+[
+  {
+    "id": "fran",
+    "name": "Fran",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 21-15-9",
+    "summary": "Thrusters e pull-ups em piramidal 21-15-9. O clássico teste de fôlego e dor.",
+    "description": "21-15-9 repetições, no menor tempo possível:\n• Thrusters — 43/30 kg (95/65 lb)\n• Pull-ups",
+    "scaling": "Scaled: thruster 30/20 kg e pull-ups com elástico ou jumping pull-ups. Foundations: thruster só com barra (15/10 kg) e ring rows.",
+    "tip": "Toque +1 round ao terminar cada bloco (21, 15 e 9). O timer encerra sozinho no 3º round e registra seus splits para o Fantasma.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 720,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Thrusters",
+        "reps": 21
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 21
+      },
+      {
+        "name": "Thrusters",
+        "reps": 15
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 15
+      },
+      {
+        "name": "Thrusters",
+        "reps": 9
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 9
+      }
+    ]
+  },
+  {
+    "id": "grace",
+    "name": "Grace",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 30 reps",
+    "summary": "30 clean & jerks para o menor tempo. Simples no papel, brutal na barra.",
+    "description": "30 Clean & Jerks, no menor tempo possível:\n• 61/43 kg (135/95 lb)",
+    "scaling": "Scaled: 43/30 kg. Foundations: 30/20 kg ou power clean + push press.",
+    "tip": "Sem rounds parciais: segure para finalizar assim que soltar a última repetição. O Fantasma compara seu tempo com o melhor anterior.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 480,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Clean & Jerks",
+        "reps": 30
+      }
+    ]
+  },
+  {
+    "id": "isabel",
+    "name": "Isabel",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 30 reps",
+    "summary": "30 snatches no menor tempo. A irmã explosiva da Grace.",
+    "description": "30 Snatches, no menor tempo possível:\n• 61/43 kg (135/95 lb)",
+    "scaling": "Scaled: 43/30 kg. Foundations: 30/20 kg com power snatch.",
+    "tip": "Segure para finalizar ao terminar as 30 reps. Ritmo constante vence explosão seguida de descanso longo.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 480,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Snatches",
+        "reps": 30
+      }
+    ]
+  },
+  {
+    "id": "karen",
+    "name": "Karen",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 150 reps",
+    "summary": "150 wall balls. Encontre um ritmo que você consiga manter até o fim.",
+    "description": "150 Wall Balls, no menor tempo possível:\n• Bola 9/6 kg (20/14 lb)\n• Alvo 3,05 m / 2,74 m (10/9 pés)",
+    "scaling": "Scaled: bola 6/4,5 kg e alvo 2,74/2,13 m. Foundations: 75 wall balls com bola mais leve.",
+    "tip": "Quebre em séries de 15 a 25 reps desde o começo. Anote no diário como administrou as séries.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Wall Balls",
+        "reps": 150
+      }
+    ]
+  },
+  {
+    "id": "diane",
+    "name": "Diane",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 21-15-9",
+    "summary": "Deadlifts pesados e handstand push-ups. Força bruta e equilíbrio invertido.",
+    "description": "21-15-9 repetições, no menor tempo possível:\n• Deadlifts — 102/70 kg (225/155 lb)\n• Handstand Push-ups",
+    "scaling": "Scaled: deadlift 84/57 kg e HSPU com almofadas ou pés na caixa. Foundations: deadlift 60/40 kg e dumbbell press.",
+    "tip": "Toque +1 round ao concluir cada bloco. Se travar nas HSPU, registre como Scaled e anote a estratégia.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Deadlifts",
+        "reps": 21
+      },
+      {
+        "name": "HSPU",
+        "reps": 21
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 15
+      },
+      {
+        "name": "HSPU",
+        "reps": 15
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 9
+      },
+      {
+        "name": "HSPU",
+        "reps": 9
+      }
+    ]
+  },
+  {
+    "id": "elizabeth",
+    "name": "Elizabeth",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 21-15-9",
+    "summary": "Cleans e ring dips em 21-15-9. Ombro, quadril e fôlego no mesmo pacote.",
+    "description": "21-15-9 repetições, no menor tempo possível:\n• Cleans — 61/43 kg (135/95 lb)\n• Ring Dips",
+    "scaling": "Scaled: clean 43/30 kg e dips com elástico ou caixa. Foundations: clean 30/20 kg e bench dips.",
+    "tip": "Toque +1 round ao fechar cada bloco. O timer encerra no 3º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Cleans",
+        "reps": 21
+      },
+      {
+        "name": "Ring Dips",
+        "reps": 21
+      },
+      {
+        "name": "Cleans",
+        "reps": 15
+      },
+      {
+        "name": "Ring Dips",
+        "reps": 15
+      },
+      {
+        "name": "Cleans",
+        "reps": 9
+      },
+      {
+        "name": "Ring Dips",
+        "reps": 9
+      }
+    ]
+  },
+  {
+    "id": "jackie",
+    "name": "Jackie",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "Remo, thrusters e pull-ups. Sem descanso, sem esconderijo.",
+    "description": "No menor tempo possível:\n• 1.000 m de remo\n• 50 Thrusters — 20 kg (45 lb) para todos\n• 30 Pull-ups",
+    "scaling": "Scaled: remo 750 m, thruster 15 kg e pull-ups com elástico. Foundations: remo 500 m, thruster só com barra e ring rows.",
+    "tip": "Segure para finalizar ao terminar os pull-ups. O relógio não para durante as transições.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Remo (cal)",
+        "reps": 1000
+      },
+      {
+        "name": "Thrusters",
+        "reps": 50
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 30
+      }
+    ]
+  },
+  {
+    "id": "helen",
+    "name": "Helen",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "Corrida, kettlebell e pull-ups. O trio que não deixa dúvidas sobre o condicionamento.",
+    "description": "3 rounds, no menor tempo possível:\n• 400 m de corrida\n• 21 Kettlebell Swings — 24/16 kg (53/35 lb)\n• 12 Pull-ups",
+    "scaling": "Scaled: KB 16/12 kg e pull-ups com elástico. Foundations: 250 m de corrida, KB 12/8 kg e ring rows.",
+    "tip": "Toque +1 round ao completar os 12 pull-ups de cada volta. São 3 toques e o timer encerra sozinho.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1200,
+      "targetRounds": 3
+    }
+  },
+  {
+    "id": "annie",
+    "name": "Annie",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 50-40-30-20-10",
+    "summary": "Double-unders e sit-ups. Coordenação sob fadiga.",
+    "description": "50-40-30-20-10 repetições, no menor tempo possível:\n• Double-unders\n• Sit-ups (abdômen no solo)",
+    "scaling": "Scaled: single-unders na mesma contagem ou DU reduzidas. Foundations: 25-20-15-10-5 single-unders e sit-ups.",
+    "tip": "Toque +1 round ao terminar cada bloco de repetições. O timer encerra no 5º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Double-unders",
+        "reps": 50
+      },
+      {
+        "name": "Sit-ups",
+        "reps": 50
+      },
+      {
+        "name": "Double-unders",
+        "reps": 40
+      },
+      {
+        "name": "Sit-ups",
+        "reps": 40
+      },
+      {
+        "name": "Double-unders",
+        "reps": 30
+      },
+      {
+        "name": "Sit-ups",
+        "reps": 30
+      },
+      {
+        "name": "Double-unders",
+        "reps": 20
+      },
+      {
+        "name": "Sit-ups",
+        "reps": 20
+      },
+      {
+        "name": "Double-unders",
+        "reps": 10
+      },
+      {
+        "name": "Sit-ups",
+        "reps": 10
+      }
+    ]
+  },
+  {
+    "id": "angie",
+    "name": "Angie",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 100 reps cada",
+    "summary": "100 de cada: pull-ups, push-ups, sit-ups e agachamentos. Sem divisão, sem desculpa.",
+    "description": "No menor tempo possível:\n• 100 Pull-ups\n• 100 Push-ups\n• 100 Sit-ups\n• 100 Air Squats",
+    "scaling": "Scaled: 75 de cada e pull-ups com elástico. Foundations: 50 de cada com ring rows e push-ups na caixa.",
+    "tip": "Segure para finalizar após a última repetição de agachamento. Se quebrar os movimentos em séries, anote no diário.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1500,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "amanda",
+    "name": "Amanda",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 9-7-5",
+    "summary": "Muscle-ups e snatches pesados em 9-7-5. Técnica e potência no limite.",
+    "description": "9-7-5 repetições, no menor tempo possível:\n• Muscle-ups\n• Snatches — 61/43 kg (135/95 lb)",
+    "scaling": "Scaled: 43/30 kg e muscle-ups com elástico ou bar muscle-ups. Foundations: 7-5-3 power snatches 30/20 kg e pull-ups + dips.",
+    "tip": "Toque +1 round ao terminar cada bloco. O timer encerra no 3º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Muscle-ups",
+        "reps": 9
+      },
+      {
+        "name": "Snatches",
+        "reps": 9
+      },
+      {
+        "name": "Muscle-ups",
+        "reps": 7
+      },
+      {
+        "name": "Snatches",
+        "reps": 7
+      },
+      {
+        "name": "Muscle-ups",
+        "reps": 5
+      },
+      {
+        "name": "Snatches",
+        "reps": 5
+      }
+    ]
+  },
+  {
+    "id": "barbara",
+    "name": "Barbara",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de ginástica e agachamento, com 3 min de descanso entre eles.",
+    "description": "5 rounds, no menor tempo possível:\n• 20 Pull-ups\n• 30 Push-ups\n• 40 Sit-ups\n• 50 Air Squats\n• 3 minutos de descanso entre os rounds (o relógio continua correndo)",
+    "scaling": "Scaled: 15 pull-ups com elástico, 25 push-ups, 35 sit-ups e 40 squats. Foundations: 3 rounds reduzidos.",
+    "tip": "Toque +1 round ao terminar cada sequência ANTES do descanso. O tempo total inclui as pausas de 3 min.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 5
+    }
+  },
+  {
+    "id": "chelsea",
+    "name": "Chelsea",
+    "category": "girls",
+    "scoreType": "rounds_reps",
+    "format": "EMOM 30 min",
+    "summary": "A cada minuto, por 30 minutos: 5 pull-ups, 10 push-ups e 15 agachamentos.",
+    "description": "EMOM de 30 minutos. No início de cada minuto, complete:\n• 5 Pull-ups\n• 10 Push-ups\n• 15 Air Squats\nO que sobrar do minuto é descanso.",
+    "scaling": "Scaled: 3 pull-ups com elástico, 8 push-ups e 12 squats. Foundations: 2 ring rows, 5 push-ups na caixa e 10 squats.",
+    "tip": "O timer avança os rounds sozinho e bipa a cada novo minuto. Se não completar um round, anote em quais falhou.",
+    "timer": {
+      "mode": "emom",
+      "emomIntervalSeconds": 60,
+      "emomRounds": 30
+    }
+  },
+  {
+    "id": "cindy",
+    "name": "Cindy",
+    "category": "girls",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "20 minutos repetindo 5 pull-ups, 10 push-ups e 15 agachamentos.",
+    "description": "AMRAP de 20 minutos:\n• 5 Pull-ups\n• 10 Push-ups\n• 15 Air Squats",
+    "scaling": "Scaled: 3 pull-ups com elástico, 8 push-ups (ou na caixa) e 12 squats. Foundations: ring rows, push-ups na caixa e 10 squats.",
+    "tip": "Toque +1 round a cada sequência completa. Ao final, informe as reps extras no resumo. O Fantasma mostra se você está à frente da sua melhor marca.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    }
+  },
+  {
+    "id": "eva",
+    "name": "Eva",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de 800 m, swings pesados e pull-ups. Um teste de resistência de longo fôlego.",
+    "description": "5 rounds, no menor tempo possível:\n• 800 m de corrida\n• 30 Kettlebell Swings — 32/24 kg (70/53 lb)\n• 30 Pull-ups",
+    "scaling": "Scaled: 400 m, KB 24/16 kg e 15 pull-ups com elástico. Foundations: 3 rounds de 250 m, KB 12/8 kg e ring rows.",
+    "tip": "Toque +1 round ao completar os pull-ups de cada volta. O timer encerra no 5º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2700,
+      "targetRounds": 5
+    }
+  },
+  {
+    "id": "kelly",
+    "name": "Kelly",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "Corrida, box jumps e wall balls por 5 rounds. O básico feito com pulmão.",
+    "description": "5 rounds, no menor tempo possível:\n• 400 m de corrida\n• 30 Box Jumps — 60/50 cm (24/20 pol)\n• 30 Wall Balls — 9/6 kg (20/14 lb) para 3,05/2,74 m",
+    "scaling": "Scaled: 400 m, box 50/40 cm e bola 6/4,5 kg. Foundations: 250 m, step-ups e 20 wall balls leves.",
+    "tip": "Toque +1 round ao concluir os 30 wall balls. O timer encerra no 5º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 5
+    }
+  },
+  {
+    "id": "linda",
+    "name": "Linda",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 10-9-…-1",
+    "summary": "O temido trio: deadlift, supino e clean com cargas proporcionais ao seu peso corporal.",
+    "description": "10-9-8-7-6-5-4-3-2-1 repetições, no menor tempo possível:\n• Deadlift — 1,5× peso corporal\n• Bench Press — 1× peso corporal\n• Clean — 0,75× peso corporal",
+    "scaling": "Scaled: 1,25× / 0,85× / 0,6× do peso corporal. Foundations: cargas fixas leves e 5 rounds (5-4-3-2-1).",
+    "tip": "Cada bloco (10, 9, 8...) é um round: toque +1 round ao completar os três movimentos. Peso corporal em kg; converta na tela de Cargas se precisar.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": 10
+    }
+  },
+  {
+    "id": "mary",
+    "name": "Mary",
+    "category": "girls",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "20 minutos de handstand push-ups, pistol squats e pull-ups.",
+    "description": "AMRAP de 20 minutos:\n• 5 Handstand Push-ups\n• 10 Pistol Squats (alternando as pernas)\n• 15 Pull-ups",
+    "scaling": "Scaled: HSPU com pés na caixa, pistol com apoio ou para caixa e pull-ups com elástico. Foundations: dumbbell press, agachamento búlgaro e ring rows.",
+    "tip": "Toque +1 round a cada sequência completa. Informe reps extras no resumo se parar no meio de um round.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    }
+  },
+  {
+    "id": "nancy",
+    "name": "Nancy",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de 400 m e 15 overhead squats. Corrida e agachamento com barra acima da cabeça.",
+    "description": "5 rounds, no menor tempo possível:\n• 400 m de corrida\n• 15 Overhead Squats — 43/30 kg (95/65 lb)",
+    "scaling": "Scaled: 30/20 kg e 10 OHS. Foundations: 250 m, 10 OHS com barra leve ou PVC.",
+    "tip": "Toque +1 round ao terminar os 15 OHS de cada volta. O timer encerra no 5º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1500,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "Overhead Squats",
+        "reps": 15
+      }
+    ]
+  },
+  {
+    "id": "nicole",
+    "name": "Nicole",
+    "category": "girls",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "20 minutos alternando 400 m de corrida e o máximo de pull-ups.",
+    "description": "AMRAP de 20 minutos:\n• 400 m de corrida\n• Máximo de Pull-ups (sem parar para descansar antes de voltar a correr)",
+    "scaling": "Scaled: 250 m e pull-ups com elástico. Foundations: 200 m e ring rows.",
+    "tip": "Cada corrida + série de pull-ups é 1 round: toque +1 round ao voltar para a corrida. Anote as parciais de pull-ups no diário.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    }
+  },
+  {
+    "id": "murph",
+    "name": "Murph",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 1 milha + 600 reps + 1 milha",
+    "summary": "O Hero WOD mais famoso: 1 milha, 100/200/300 e mais 1 milha. Em memória de Michael P. Murphy.",
+    "description": "No menor tempo possível:\n• 1 milha de corrida (1.609 m)\n• 100 Pull-ups\n• 200 Push-ups\n• 300 Air Squats\n• 1 milha de corrida (1.609 m)\nFaça os pull-ups, push-ups e agachamentos particionados como quiser. Colete 9/6 kg (20/14 lb) se possível.",
+    "scaling": "Scaled: metade das repetições (50/100/150) ou elástico nos pull-ups e push-ups na caixa. Foundations: 1/2 milha + 25/50/75 + 1/2 milha.",
+    "tip": "Use o cap de 60 min do app. Registre no diário como particionou (ex.: 20 rounds de 5-10-15). Para o Fantasma, use o mesmo tipo de participação.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3600,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "dt",
+    "name": "DT",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de 12 deadlifts, 9 hang power cleans e 6 push jerks. Em memória de Adam Brown.",
+    "description": "5 rounds, no menor tempo possível:\n• 12 Deadlifts — 70/48 kg (155/105 lb)\n• 9 Hang Power Cleans — 70/48 kg\n• 6 Push Jerks — 70/48 kg",
+    "scaling": "Scaled: 52/38 kg. Foundations: 3 rounds com 43/30 kg e 9-6-3 reps.",
+    "tip": "Toque +1 round ao concluir os 6 push jerks de cada volta. O timer encerra no 5º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1200,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Deadlifts",
+        "reps": 12
+      },
+      {
+        "name": "Hang Power Cleans",
+        "reps": 9
+      },
+      {
+        "name": "Push Jerks",
+        "reps": 6
+      }
+    ]
+  },
+  {
+    "id": "josh",
+    "name": "Josh",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 21-15-9",
+    "summary": "Overhead squats e burpees em 21-15-9. Em memória do Sargento Joshua Brennan.",
+    "description": "21-15-9 repetições, no menor tempo possível:\n• Overhead Squats — 43/30 kg (95/65 lb)\n• Burpees",
+    "scaling": "Scaled: OHS 30/20 kg. Foundations: OHS com barra leve (15/10 kg) e burpees sem salto.",
+    "tip": "Toque +1 round ao terminar cada bloco. O timer encerra no 3º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": 3
+    }
+  },
+  {
+    "id": "jason",
+    "name": "Jason",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 4 blocos",
+    "summary": "250 agachamentos e 50 muscle-ups intercalados em blocos. Em memória de Jason Dale Lewis.",
+    "description": "No menor tempo possível:\n• 100 Air Squats + 5 Muscle-ups\n• 75 Air Squats + 10 Muscle-ups\n• 50 Air Squats + 15 Muscle-ups\n• 25 Air Squats + 20 Muscle-ups",
+    "scaling": "Scaled: muscle-ups com elástico ou jumping bar muscle-ups. Foundations: 3 rounds de 30 squats + 3 pull-ups + 3 dips.",
+    "tip": "Toque +1 round ao terminar cada bloco de muscle-ups. São 4 toques e o timer encerra.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": 4
+    }
+  },
+  {
+    "id": "michael",
+    "name": "Michael",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "800 m, extensões de coluna e sit-ups por 3 rounds. Em memória de Michael McGreevy.",
+    "description": "3 rounds, no menor tempo possível:\n• 800 m de corrida\n• 50 Back Extensions\n• 50 Sit-ups",
+    "scaling": "Scaled: 600 m, 35 extensões e 35 sit-ups. Foundations: 400 m, 25 extensões no solo (superman) e 25 sit-ups.",
+    "tip": "Toque +1 round ao terminar os 50 sit-ups de cada volta. O timer encerra no 3º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2100,
+      "targetRounds": 3
+    }
+  },
+  {
+    "id": "badger",
+    "name": "Badger",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "Squat cleans, pull-ups e 800 m por 3 rounds. Em memória de David Badger.",
+    "description": "3 rounds, no menor tempo possível:\n• 30 Squat Cleans — 43/30 kg (95/65 lb)\n• 30 Pull-ups\n• 800 m de corrida",
+    "scaling": "Scaled: 30/20 kg, 15 pull-ups com elástico e 600 m. Foundations: 2 rounds de 15 cleans leves, ring rows e 400 m.",
+    "tip": "Toque +1 round ao completar a corrida de cada volta. O timer encerra no 3º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2100,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 3,
+    "exercises": [
+      {
+        "name": "Squat Cleans",
+        "reps": 30
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 30
+      },
+      {
+        "name": "Corrida 800 m (volta)",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "nate",
+    "name": "Nate",
+    "category": "heroes",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "20 minutos de muscle-ups, handstand push-ups e swings pesados. Em memória de Nate Hardy.",
+    "description": "AMRAP de 20 minutos:\n• 2 Muscle-ups\n• 4 Handstand Push-ups\n• 8 Kettlebell Swings — 32/24 kg (70/53 lb)",
+    "scaling": "Scaled: muscle-ups com elástico, HSPU com pés na caixa e KB 24/16 kg. Foundations: pull-ups + dips, dumbbell press e KB 12/8 kg.",
+    "tip": "Toque +1 round a cada sequência completa e informe as reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Muscle-ups",
+        "reps": 2
+      },
+      {
+        "name": "HSPU",
+        "reps": 4
+      },
+      {
+        "name": "KB Swings",
+        "reps": 8
+      }
+    ]
+  },
+  {
+    "id": "ryan",
+    "name": "Ryan",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de 7 muscle-ups e 21 burpees. Em memória de Ryan Hummert.",
+    "description": "5 rounds, no menor tempo possível:\n• 7 Muscle-ups\n• 21 Burpees",
+    "scaling": "Scaled: 4 muscle-ups com elástico ou jumping bar muscle-ups, 15 burpees. Foundations: 3 rounds de 5 pull-ups + 5 dips e 10 burpees.",
+    "tip": "Toque +1 round ao concluir os 21 burpees de cada volta. O timer encerra no 5º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1500,
+      "targetRounds": 5
+    }
+  },
+  {
+    "id": "small",
+    "name": "Small",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "Remo, burpees, box jumps e corrida por 3 rounds. Em memória de Keith Small.",
+    "description": "3 rounds, no menor tempo possível:\n• 1.000 m de remo\n• 50 Burpees\n• 50 Box Jumps — 60/50 cm (24/20 pol)\n• 800 m de corrida",
+    "scaling": "Scaled: 750 m, 35 burpees, 35 box jumps 50/40 cm e 600 m. Foundations: 2 rounds de 500 m, 20 step-ups e 400 m.",
+    "tip": "Toque +1 round ao completar a corrida de cada volta. O timer encerra no 3º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3000,
+      "targetRounds": 3
+    }
+  },
+  {
+    "id": "tommy-v",
+    "name": "Tommy V",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 21-15-9",
+    "summary": "Thrusters pesados e rope climbs em 21-15-9. Em memória de Thomas Fogarty.",
+    "description": "21-15-9 repetições, no menor tempo possível:\n• Thrusters — 52/35 kg (115/75 lb)\n• Rope Climbs (15 pés / 4,6 m)",
+    "scaling": "Scaled: 43/30 kg e 9-6-3 rope climbs ou subidas com pés no chão. Foundations: thruster 20/15 kg e 3 rounds de 10-8-6 com corda assistida.",
+    "tip": "Toque +1 round ao concluir as subidas de corda de cada bloco. O timer encerra no 3º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1500,
+      "targetRounds": 3
+    }
+  },
+  {
+    "id": "randy",
+    "name": "Randy",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 75 reps",
+    "summary": "75 power snatches. Em memória do Sargento Randy Simmons.",
+    "description": "75 Power Snatches, no menor tempo possível:\n• 34/24 kg (75/55 lb)",
+    "scaling": "Scaled: 30/20 kg. Foundations: 50 power snatches com 20/15 kg.",
+    "tip": "Segure para finalizar na última repetição. Se quebrar em séries, anote quantas séries usou.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 720,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Power Snatches",
+        "reps": 75
+      }
+    ]
+  },
+  {
+    "id": "the-seven",
+    "name": "The Seven",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 7 rounds × 7 reps",
+    "summary": "7 rounds de 7 movimentos com 7 repetições cada. Em memória de sete heróis.",
+    "description": "7 rounds, no menor tempo possível:\n• 7 Handstand Push-ups\n• 7 Thrusters — 61/43 kg (135/95 lb)\n• 7 Knees-to-Elbows\n• 7 Deadlifts — 111/75 kg (245/165 lb)\n• 7 Burpees\n• 7 Kettlebell Swings — 32/24 kg (70/53 lb)\n• 7 Pull-ups",
+    "scaling": "Scaled: 52/35 kg no thruster, 84/57 kg no deadlift, KB 24/16 kg, HSPU com almofadas e pull-ups com elástico. Foundations: 4 rounds com cargas leves e movimentos assistidos.",
+    "tip": "Toque +1 round ao concluir os 7 pull-ups de cada volta. O timer encerra no 7º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2700,
+      "targetRounds": 7
+    },
+    "exerciseRounds": 7,
+    "exercises": [
+      {
+        "name": "HSPU",
+        "reps": 7
+      },
+      {
+        "name": "Thrusters",
+        "reps": 7
+      },
+      {
+        "name": "Knees-to-Elbows",
+        "reps": 7
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 7
+      },
+      {
+        "name": "Burpees",
+        "reps": 7
+      },
+      {
+        "name": "KB Swings",
+        "reps": 7
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 7
+      }
+    ]
+  },
+  {
+    "id": "lumberjack-20",
+    "name": "Lumberjack 20",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 20 reps de cada",
+    "summary": "Sete movimentos, 20 repetições de cada. Em memória das vítimas de Fort Hood (2009).",
+    "description": "No menor tempo possível:\n• 20 Deadlifts — 125/84 kg (275/185 lb)\n• 20 Kettlebell Swings — 32/24 kg (70/53 lb)\n• 20 Overhead Squats — 52/35 kg (115/75 lb)\n• 20 Burpees\n• 20 Pull-ups\n• 20 Box Jumps — 60/50 cm (24/20 pol)\n• 20 Dumbbell Squat Cleans — 20/15 kg (45/30 lb) em cada mão",
+    "scaling": "Scaled: deadlift 102/70 kg, OHS 43/30 kg, DB 15/10 kg e box 50/40 cm. Foundations: 3 rounds de 10 reps com cargas leves.",
+    "tip": "Faça os 7 blocos em sequência e segure para finalizar ao término do último dumbbell squat clean. Anote as cargas usadas no diário.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2700,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "jt",
+    "name": "J.T.",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 21-15-9",
+    "summary": "Handstand push-ups, ring dips e push-ups em 21-15-9. Em memória de Joshua Tomlinson.",
+    "description": "21-15-9 repetições, no menor tempo possível:\n• Handstand Push-ups\n• Ring Dips\n• Push-ups",
+    "scaling": "Scaled: HSPU com almofadas ou pés na caixa, dips com elástico ou caixa. Foundations: dumbbell press, bench dips e push-ups na caixa.",
+    "tip": "Toque +1 round ao concluir os push-ups de cada bloco. O timer encerra no 3º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1200,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "HSPU",
+        "reps": 21
+      },
+      {
+        "name": "Ring Dips",
+        "reps": 21
+      },
+      {
+        "name": "Push-ups",
+        "reps": 21
+      },
+      {
+        "name": "HSPU",
+        "reps": 15
+      },
+      {
+        "name": "Ring Dips",
+        "reps": 15
+      },
+      {
+        "name": "Push-ups",
+        "reps": 15
+      },
+      {
+        "name": "HSPU",
+        "reps": 9
+      },
+      {
+        "name": "Ring Dips",
+        "reps": 9
+      },
+      {
+        "name": "Push-ups",
+        "reps": 9
+      }
+    ]
+  },
+  {
+    "id": "danny",
+    "name": "Danny",
+    "category": "heroes",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "20 minutos de box jumps, push press e pull-ups. Em memória do Sargento Daniel Crabtree.",
+    "description": "AMRAP de 20 minutos:\n• 30 Box Jumps — 60/50 cm (24/20 pol)\n• 20 Push Press — 52/35 kg (115/75 lb)\n• 30 Pull-ups",
+    "scaling": "Scaled: box 50/40 cm, push press 43/30 kg e pull-ups com elástico. Foundations: step-ups, dumbbell press e ring rows.",
+    "tip": "Toque +1 round a cada sequência completa. Informe reps extras no resumo se o tempo acabar no meio.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    }
+  },
+  {
+    "id": "open-11-1",
+    "name": "Open 11.1",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 10 min",
+    "summary": "Double-unders e power snatches. O primeiro WOD da história do Open.",
+    "description": "AMRAP de 10 minutos:\n• 30 Double-unders\n• 15 Power Snatches — 34/24 kg (75/55 lb)",
+    "scaling": "Scaled: 60 single-unders e 15 power snatches 20/15 kg. Foundations: single-unders e power snatches com barra leve.",
+    "tip": "Toque +1 round ao concluir os 15 snatches. O Fantasma compara seus rounds com a melhor marca anterior.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 600
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Burpees (alvo 15cm)",
+        "reps": 30
+      },
+      {
+        "name": "Power Snatches",
+        "reps": 30
+      }
+    ]
+  },
+  {
+    "id": "open-11-2",
+    "name": "Open 11.2",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 15 min",
+    "summary": "Deadlifts, push-ups com as mãos saindo do chão e box jumps.",
+    "description": "AMRAP de 15 minutos:\n• 9 Deadlifts — 70/48 kg (155/105 lb)\n• 12 Push-ups (mãos saem do chão embaixo do peito)\n• 15 Box Jumps — 60/50 cm (24/20 pol)",
+    "scaling": "Scaled: deadlift 52/38 kg, push-ups na caixa e box 50/40 cm. Foundations: deadlift leve, push-ups na caixa e step-ups.",
+    "tip": "Toque +1 round ao concluir os 15 box jumps. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 900
+    }
+  },
+  {
+    "id": "open-12-1",
+    "name": "Open 12.1",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 7 min",
+    "summary": "Sete minutos de burpees. Só isso. E é mais do que suficiente.",
+    "description": "AMRAP de 7 minutos:\n• Burpees (peito no chão e salto tocando a barra com as duas mãos)",
+    "scaling": "Scaled: burpee sem o toque na barra. Foundations: burpee com passo para trás e para frente.",
+    "tip": "Cada burpee é uma repetição, mas aqui o +1 round marca blocos de 10 burpees para o Fantasma acompanhar seu ritmo. Informe as reps restantes no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 420
+    }
+  },
+  {
+    "id": "open-12-3",
+    "name": "Open 12.3",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 18 min",
+    "summary": "Box jumps, push press e toes-to-bar por 18 minutos.",
+    "description": "AMRAP de 18 minutos:\n• 15 Box Jumps — 60/50 cm (24/20 pol)\n• 12 Push Press — 52/35 kg (115/75 lb)\n• 9 Toes-to-Bar",
+    "scaling": "Scaled: box 50/40 cm, push press 38/25 kg e knees-to-elbows. Foundations: step-ups, dumbbell press e elevação de joelhos.",
+    "tip": "Toque +1 round ao concluir os 9 toes-to-bar. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1080
+    }
+  },
+  {
+    "id": "open-12-4",
+    "name": "Open 12.4",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 12 min",
+    "summary": "150 wall balls, 90 double-unders e 30 muscle-ups em 12 minutos.",
+    "description": "AMRAP de 12 minutos:\n• 150 Wall Balls — 9/6 kg (20/14 lb) para 3,05/2,74 m\n• 90 Double-unders\n• 30 Muscle-ups",
+    "scaling": "Scaled: 120 wall balls 6/4,5 kg, 60 double-unders e 12 muscle-ups (ou jumping bar muscle-ups). Foundations: 75 wall balls leves, 60 single-unders e 15 pull-ups + dips.",
+    "tip": "Este WOD é um AMRAP: se completar uma volta inteira, comece outra. Toque +1 round a cada 30 muscle-ups concluídos.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 720
+    }
+  },
+  {
+    "id": "open-13-2",
+    "name": "Open 13.2",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 10 min",
+    "summary": "Shoulder-to-overhead, deadlifts e box jumps. Um clássico de ritmo.",
+    "description": "AMRAP de 10 minutos:\n• 5 Shoulder-to-Overheads — 52/35 kg (115/75 lb)\n• 10 Deadlifts — 52/35 kg\n• 15 Box Jumps — 60/50 cm (24/20 pol)",
+    "scaling": "Scaled: 38/25 kg e box 50/40 cm. Foundations: 20/15 kg e step-ups.",
+    "tip": "Toque +1 round ao concluir os 15 box jumps. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 600
+    }
+  },
+  {
+    "id": "open-14-4",
+    "name": "Open 14.4",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 14 min",
+    "summary": "Remo, toes-to-bar, wall balls, cleans e muscle-ups. O Open em sua forma mais completa.",
+    "description": "AMRAP de 14 minutos:\n• 60 Calorias de remo\n• 50 Toes-to-Bar\n• 40 Wall Balls — 9/6 kg (20/14 lb) para 3,05/2,74 m\n• 30 Cleans — 61/43 kg (135/95 lb)\n• 20 Muscle-ups",
+    "scaling": "Scaled: 50 cal, 40 TTB (ou knees-to-elbows), 30 wall balls 6/4,5 kg, 20 cleans 43/30 kg e 10 muscle-ups (ou 10 pull-ups + 10 dips). Foundations: metade das reps e movimentos assistidos.",
+    "tip": "Toque +1 round ao concluir os 20 muscle-ups. Se parar no meio, informe as reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 840
+    }
+  },
+  {
+    "id": "open-15-1",
+    "name": "Open 15.1",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 9 min",
+    "summary": "Toes-to-bar, deadlifts e snatches em 9 minutos.",
+    "description": "AMRAP de 9 minutos:\n• 15 Toes-to-Bar\n• 10 Deadlifts — 52/35 kg (115/75 lb)\n• 5 Snatches — 52/35 kg",
+    "scaling": "Scaled: 38/25 kg e knees-to-elbows. Foundations: elevação de joelhos, deadlift 30/20 kg e power snatch 20/15 kg.",
+    "tip": "Toque +1 round ao concluir os 5 snatches. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 540
+    }
+  },
+  {
+    "id": "open-15-3",
+    "name": "Open 15.3",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 14 min",
+    "summary": "Muscle-ups, wall balls e double-unders por 14 minutos.",
+    "description": "AMRAP de 14 minutos:\n• 7 Muscle-ups\n• 50 Wall Balls — 9/6 kg (20/14 lb) para 3,05/2,74 m\n• 100 Double-unders",
+    "scaling": "Scaled: 7 muscle-ups (jumping bar muscle-ups ou pull-ups + dips), 30 wall balls 6/4,5 kg e 100 single-unders (ou 50 DU). Foundations: 5 pull-ups + 5 dips, 20 wall balls leves e 100 single-unders.",
+    "tip": "Toque +1 round ao concluir os 100 double-unders. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 840
+    }
+  },
+  {
+    "id": "open-15-5",
+    "name": "Open 15.5",
+    "category": "open",
+    "scoreType": "time",
+    "format": "For Time · 15.5 · cap 20 min",
+    "summary": "Remo e thrusters em 27-21-15-9. O clássico teste de pulmão de 2015.",
+    "description": "27-21-15-9 repetições, no menor tempo possível:\n• Calorias de remo\n• Thrusters — 43/30 kg (95/65 lb)",
+    "scaling": "Scaled: thruster 30/20 kg. Foundations: 15-12-9-6 com thruster só com barra (15/10 kg).",
+    "tip": "Para o Fantasma acompanhar seu ritmo, cada bloco (27, 21, 15, 9) é 1 round: toque +1 round ao terminar as reps do bloco. O timer encerra no 4º toque ou no cap de 20 min.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1200,
+      "targetRounds": 4
+    }
+  },
+  {
+    "id": "open-16-3",
+    "name": "Open 16.3",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 7 min",
+    "summary": "Power snatches e bar muscle-ups em 7 minutos.",
+    "description": "AMRAP de 7 minutos:\n• 10 Power Snatches — 34/24 kg (75/55 lb)\n• 3 Bar Muscle-ups",
+    "scaling": "Scaled: 10 power snatches 20/15 kg e 3 jumping bar muscle-ups (ou pull-ups + dips). Foundations: power snatch com barra leve e 3 pull-ups + 3 dips.",
+    "tip": "Toque +1 round ao concluir os 3 bar muscle-ups. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 420
+    }
+  },
+  {
+    "id": "open-16-4",
+    "name": "Open 16.4",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 13 min",
+    "summary": "55 deadlifts, 55 wall balls, 55 cal de remo e 55 handstand push-ups.",
+    "description": "AMRAP de 13 minutos:\n• 55 Deadlifts — 102/70 kg (225/155 lb)\n• 55 Wall Balls — 9/6 kg (20/14 lb) para 3,05/2,74 m\n• 55 Calorias de remo\n• 55 Handstand Push-ups",
+    "scaling": "Scaled: deadlift 70/48 kg, wall balls 6/4,5 kg, 55 cal e HSPU com almofadas. Foundations: 35 deadlifts 43/30 kg, 35 wall balls leves, 35 cal e dumbbell press.",
+    "tip": "Toque +1 round ao concluir os 55 handstand push-ups. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 780
+    }
+  },
+  {
+    "id": "open-17-5",
+    "name": "Open 17.5",
+    "category": "open",
+    "scoreType": "time",
+    "format": "For Time · 10 rounds · cap 40 min",
+    "summary": "10 rounds de 9 thrusters e 35 double-unders. Puro condicionamento.",
+    "description": "10 rounds, no menor tempo possível:\n• 9 Thrusters — 43/30 kg (95/65 lb)\n• 35 Double-unders\nCap do app: 40 minutos.",
+    "scaling": "Scaled: thruster 30/20 kg e 35 single-unders (ou 20 DU). Foundations: 7 rounds de 7 thrusters com barra leve e 25 single-unders.",
+    "tip": "Toque +1 round ao concluir os 35 double-unders de cada volta. São 10 toques e o timer encerra.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 10
+    }
+  },
+  {
+    "id": "open-18-1",
+    "name": "Open 18.1",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "Toes-to-bar, dumbbell hang clean & jerks e remo por 20 minutos.",
+    "description": "AMRAP de 20 minutos:\n• 8 Toes-to-Bar\n• 10 Dumbbell Hang Clean & Jerks — 22,5/15 kg (50/35 lb), 5 em cada braço\n• 14 Calorias de remo (homens) / 12 Calorias (mulheres)",
+    "scaling": "Scaled: 8 toes-to-bar (ou knees-to-elbows), DB 15/10 kg e 12/10 cal. Foundations: elevação de joelhos, DB 10/7,5 kg e 10/8 cal.",
+    "tip": "Toque +1 round ao concluir as calorias de remo. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    }
+  },
+  {
+    "id": "open-19-1",
+    "name": "Open 19.1",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 15 min",
+    "summary": "19 wall balls e 19 calorias de remo, sem parar, por 15 minutos.",
+    "description": "AMRAP de 15 minutos:\n• 19 Wall Balls — 9/6 kg (20/14 lb) para 3,05/2,74 m\n• 19 Calorias de remo",
+    "scaling": "Scaled: 19 wall balls 6/4,5 kg e 19 cal de remo. Foundations: 15 wall balls leves e 15 cal.",
+    "tip": "Toque +1 round ao concluir as 19 calorias de remo. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 900
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Wall Balls",
+        "reps": 19
+      },
+      {
+        "name": "Cal Remo",
+        "reps": 19
+      }
+    ]
+  },
+  {
+    "id": "open-19-5",
+    "name": "Open 19.5",
+    "category": "open",
+    "scoreType": "time",
+    "format": "For Time · 33-27-21-15-9 · cap 20 min",
+    "summary": "Thrusters e chest-to-bar pull-ups em 33-27-21-15-9. A famosa 'Fran dobrada'.",
+    "description": "33-27-21-15-9 repetições, no menor tempo possível:\n• Thrusters — 43/30 kg (95/65 lb)\n• Chest-to-Bar Pull-ups\nCap: 20 minutos.",
+    "scaling": "Scaled: thruster 30/20 kg e pull-ups (chin over bar). Foundations: 15-12-9-6-3 com thruster só com barra e jumping pull-ups.",
+    "tip": "Toque +1 round ao concluir cada bloco de pull-ups (5 toques). O timer encerra no 5º toque.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1200,
+      "targetRounds": 5
+    }
+  },
+  {
+    "id": "open-20-1",
+    "name": "Open 20.1",
+    "category": "open",
+    "scoreType": "time",
+    "format": "For Time · 10 rounds · cap 15 min",
+    "summary": "10 rounds de 8 ground-to-overheads e 10 bar-facing burpees.",
+    "description": "10 rounds, no menor tempo possível:\n• 8 Ground-to-Overheads — 43/30 kg (95/65 lb)\n• 10 Bar-Facing Burpees\nCap: 15 minutos.",
+    "scaling": "Scaled: 30/20 kg e burpees com passo (sem salto). Foundations: 7 rounds de 6 ground-to-overheads com barra leve e 8 burpees com passo.",
+    "tip": "Toque +1 round ao concluir os 10 burpees de cada volta. São 10 toques e o timer encerra.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": 10
+    }
+  },
+  {
+    "id": "open-20-2",
+    "name": "Open 20.2",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "Dumbbell thrusters, toes-to-bar e double-unders por 20 minutos.",
+    "description": "AMRAP de 20 minutos:\n• 4 Dumbbell Thrusters — 22,5/15 kg (50/35 lb), um em cada ombro\n• 6 Toes-to-Bar\n• 24 Double-unders",
+    "scaling": "Scaled: DB 15/10 kg, 6 knees-to-elbows e 24 single-unders. Foundations: DB 7,5/5 kg (um braço), elevação de joelhos e 24 single-unders.",
+    "tip": "Toque +1 round ao concluir os 24 double-unders. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    }
+  },
+  {
+    "id": "open-22-1",
+    "name": "Open 22.1",
+    "category": "open",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 15 min",
+    "summary": "Wall walks, dumbbell snatches e box jump-overs em 15 minutos.",
+    "description": "AMRAP de 15 minutos:\n• 3 Wall Walks\n• 12 Dumbbell Snatches — 22,5/15 kg (50/35 lb), alternando os braços\n• 15 Box Jump-Overs — 60/50 cm (24/20 pol)",
+    "scaling": "Scaled: 2 wall walks, DB 15/10 kg e box 50/40 cm. Foundations: 2 wall walks assistidos, DB 10/7,5 kg e step-overs de 50/40 cm.",
+    "tip": "Toque +1 round ao concluir os 15 box jump-overs. Informe reps extras no resumo.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 900
+    }
+  },
+  {
+    "id": "strength-snatch",
+    "name": "Snatch 1RM",
+    "category": "strength",
+    "scoreType": "max_load",
+    "format": "Carga Máxima · 1RM",
+    "summary": "Seu melhor arranco com uma repetição. O teste máximo de potência e técnica.",
+    "description": "Estabeleça seu 1RM no Snatch (arranco).\nA carga só conta se a barra for elevada do solo até acima da cabeça em um único movimento contínuo, com recepção estável e controle total.",
+    "tip": "Registre na tela de Cargas para desbloquear a tabela de porcentagens e usar na calculadora de anilhas.",
+    "liftId": "snatch"
+  },
+  {
+    "id": "strength-clean-jerk",
+    "name": "Clean & Jerk 1RM",
+    "category": "strength",
+    "scoreType": "max_load",
+    "format": "Carga Máxima · 1RM",
+    "summary": "Seu melhor clean & jerk com uma repetição. Força, potência e coordenação.",
+    "description": "Estabeleça seu 1RM no Clean & Jerk.\nClean até os ombros + jerk acima da cabeça com cotovelos estendidos e recepção controlada.",
+    "tip": "Registre na tela de Cargas para desbloquear a tabela de porcentagens e usar na calculadora de anilhas.",
+    "liftId": "clean-jerk"
+  },
+  {
+    "id": "strength-back-squat",
+    "name": "Back Squat 1RM",
+    "category": "strength",
+    "scoreType": "max_load",
+    "format": "Carga Máxima · 1RM",
+    "summary": "Seu melhor agachamento nas costas com uma repetição. A base de força do atleta.",
+    "description": "Estabeleça seu 1RM no Back Squat.\nBarra nas costas, quadril e joelhos abaixo da linha da dobra do quadril na profundidade máxima e retorno em pé sem ajuda.",
+    "tip": "Registre na tela de Cargas para desbloquear a tabela de porcentagens e usar na calculadora de anilhas.",
+    "liftId": "back-squat"
+  },
+  {
+    "id": "strength-deadlift",
+    "name": "Deadlift 1RM",
+    "category": "strength",
+    "scoreType": "max_load",
+    "format": "Carga Máxima · 1RM",
+    "summary": "Seu melhor levantamento terra com uma repetição. Pura força de quadril e coluna.",
+    "description": "Estabeleça seu 1RM no Deadlift.\nBarra no chão, pegada permitida, joelhos e quadril estendidos no topo e descida controlada até o solo.",
+    "tip": "Registre na tela de Cargas para desbloquear a tabela de porcentagens e usar na calculadora de anilhas.",
+    "liftId": "deadlift"
+  },
+  {
+    "id": "strength-strict-press",
+    "name": "Strict Press 1RM",
+    "category": "strength",
+    "scoreType": "max_load",
+    "format": "Carga Máxima · 1RM",
+    "summary": "Seu melhor desenvolvimento estrito com uma repetição. Sem impulso de pernas.",
+    "description": "Estabeleça seu 1RM no Strict Press (Shoulder Press).\nBarra nos ombros, sem usar as pernas para impulsionar; cabeça recua e volta conforme a barra passa, finalizando com cotovelos estendidos e barra sobre o meio dos pés.",
+    "tip": "Registre na tela de Cargas para desbloquear a tabela de porcentagens e usar na calculadora de anilhas.",
+    "liftId": "strict-press"
+  },
+  {
+    "id": "kalsu",
+    "name": "Kalsu",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 100 thrusters (burpees a cada minuto)",
+    "summary": "100 thrusters com 5 burpees no início de cada minuto. Em memória de James Robert Kalsu.",
+    "description": "For Time:\n• 100 Thrusters — 61/43 kg (135/95 lb)\n\nNo início de cada minuto, faça 5 burpees antes de voltar aos thrusters.",
+    "scaling": "Scaled: 43/30 kg e 3 burpees por minuto. Foundations: 30/20 kg e burpees no passo.",
+    "tip": "Mantenha as séries de thrusters curtas e constantes. O ritmo dos burpees define o treino.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "holleyman",
+    "name": "Holleyman",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 30 rounds",
+    "summary": "30 rounds de wall balls, HSPU e power clean pesado. Em memória de Aaron Holleyman.",
+    "description": "30 rounds for time:\n• 5 Wall Balls — 9/6 kg (20/14 lb)\n• 3 Handstand Push-ups\n• 1 Power Clean — 102/70 kg (225/155 lb)",
+    "scaling": "Scaled: 6/4 kg, HSPU com abmat/caixa e 70/48 kg. Foundations: 20 rounds com movimentos acessíveis.",
+    "tip": "Ritmo constante vence. Respire entre os movimentos e não falhe no clean pesado.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 30
+    },
+    "exerciseRounds": 30,
+    "exercises": [
+      {
+        "name": "Wall Balls",
+        "reps": 5
+      },
+      {
+        "name": "HSPU",
+        "reps": 3
+      },
+      {
+        "name": "Power Clean",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "whitten",
+    "name": "Whitten",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds com KB swings, box jumps, corrida, burpees e wall balls. Em memória de Dan Whitten.",
+    "description": "5 rounds for time:\n• 22 Kettlebell Swings — 24/16 kg\n• 22 Box Jumps — 60/50 cm\n• 400 m Run\n• 22 Burpees\n• 22 Wall Balls — 9/6 kg (20/14 lb)",
+    "scaling": "Scaled: 16/12 kg, box step-ups e 14/10 wall balls. Foundations: 3 rounds.",
+    "tip": "Quebre os 22 reps em blocos pequenos e mantenha transições curtas.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3600,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Kettlebell Swings",
+        "reps": 22
+      },
+      {
+        "name": "Box Jumps",
+        "reps": 22
+      },
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "Burpees",
+        "reps": 22
+      },
+      {
+        "name": "Wall Balls",
+        "reps": 22
+      }
+    ]
+  },
+  {
+    "id": "manion",
+    "name": "Manion",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 7 rounds",
+    "summary": "7 rounds de corrida e back squats pesados. Em memória de Travis Manion.",
+    "description": "7 rounds for time:\n• 400 m Run\n• 29 Back Squats — 61/43 kg (135/95 lb)",
+    "scaling": "Scaled: 43/30 kg. Foundations: 5 rounds com 200 m e 15 squats.",
+    "tip": "Saia da corrida com controle para não perder posição no agachamento.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 7
+    },
+    "exerciseRounds": 7,
+    "exercises": [
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "Back Squats",
+        "reps": 29
+      }
+    ]
+  },
+  {
+    "id": "the-don",
+    "name": "The Don",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 66 reps por movimento",
+    "summary": "66 reps de 10 movimentos diferentes. Em memória de Donald Horton.",
+    "description": "For Time:\n• 66 Deadlifts — 50/35 kg (110/75 lb)\n• 66 Box Jumps — 60/50 cm\n• 66 Kettlebell Swings — 24/16 kg\n• 66 Knees-to-Elbows\n• 66 Sit-ups\n• 66 Pull-ups\n• 66 Thrusters — 25/20 kg (55/45 lb)\n• 66 Wall Balls — 9/6 kg\n• 66 Burpees\n• 66 Double-unders",
+    "scaling": "Scaled: reduza para 33 reps por movimento. Foundations: 22 reps por movimento.",
+    "tip": "Paceie desde o início — são 660 reps no total.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 4200,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Deadlifts",
+        "reps": 66
+      },
+      {
+        "name": "Box Jumps",
+        "reps": 66
+      },
+      {
+        "name": "Kettlebell Swings",
+        "reps": 66
+      },
+      {
+        "name": "Knees-to-Elbows",
+        "reps": 66
+      },
+      {
+        "name": "Sit-ups",
+        "reps": 66
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 66
+      },
+      {
+        "name": "Thrusters",
+        "reps": 66
+      },
+      {
+        "name": "Wall Balls",
+        "reps": 66
+      },
+      {
+        "name": "Burpees",
+        "reps": 66
+      },
+      {
+        "name": "Double-unders",
+        "reps": 66
+      }
+    ]
+  },
+  {
+    "id": "glen",
+    "name": "Glen",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "Clean & jerks, corridas, rope climbs e burpees. Em memória de Glen Doherty.",
+    "description": "For Time:\n• 30 Clean & Jerks — 61/43 kg (135/95 lb)\n• 1 mile Run\n• 10 Rope Climbs\n• 1 mile Run\n• 100 Burpees",
+    "scaling": "Scaled: 43/30 kg, rope climbs assistidas. Foundations: reduza volume de corrida e burpees.",
+    "tip": "Guarde pernas para as corridas e burpees finais.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3600,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Clean & Jerks",
+        "reps": 30
+      },
+      {
+        "name": "Corrida 1 milha (volta)",
+        "reps": 1
+      },
+      {
+        "name": "Rope Climbs",
+        "reps": 10
+      },
+      {
+        "name": "Corrida 1 milha (volta)",
+        "reps": 1
+      },
+      {
+        "name": "Burpees",
+        "reps": 100
+      }
+    ]
+  },
+  {
+    "id": "jerry",
+    "name": "Jerry",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "Corrida, remo e corrida. Em memória de Jerry Dwayne Patton.",
+    "description": "For Time:\n• 1 mile Run\n• 2.000 m Row\n• 1 mile Run",
+    "scaling": "Scaled: 800 m / 1.000 m / 800 m. Foundations: 400 m / 500 m / 400 m.",
+    "tip": "Controle o ritmo no remo para não quebrar na corrida final.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2700,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Corrida 1 milha (volta)",
+        "reps": 1
+      },
+      {
+        "name": "Remo 2.000 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "Corrida 1 milha (volta)",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "loredo",
+    "name": "Loredo",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 6 rounds",
+    "summary": "6 rounds de agachamentos, flexões, lunges e corrida. Em memória de Edwardo Loredo.",
+    "description": "6 rounds for time:\n• 24 Air Squats\n• 24 Push-ups\n• 24 Walking Lunges\n• 400 m Run",
+    "scaling": "Scaled: 12 reps por movimento. Foundations: 4 rounds com 200 m.",
+    "tip": "Mantenha as flexões em séries consistentes para não travar no meio.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 6
+    },
+    "exerciseRounds": 6,
+    "exercises": [
+      {
+        "name": "Air Squats",
+        "reps": 24
+      },
+      {
+        "name": "Push-ups",
+        "reps": 24
+      },
+      {
+        "name": "Walking Lunges",
+        "reps": 24
+      },
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "bull",
+    "name": "Bull",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 2 rounds",
+    "summary": "2 rounds longos de double-unders, overhead squats, pull-ups e corrida. Em memória de Roy Bull.",
+    "description": "2 rounds for time:\n• 200 Double-unders\n• 50 Overhead Squats — 61/43 kg (135/95 lb)\n• 50 Pull-ups\n• 1 mile Run",
+    "scaling": "Scaled: 100 DUs, 30/20 kg OHS, pull-ups com elástico e 800 m. Foundations: 1 round.",
+    "tip": "Quebre o OHS em séries seguras; o ombro cansa antes da perna.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3600,
+      "targetRounds": 2
+    },
+    "exerciseRounds": 2,
+    "exercises": [
+      {
+        "name": "Double-unders",
+        "reps": 200
+      },
+      {
+        "name": "Overhead Squats",
+        "reps": 50
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 50
+      },
+      {
+        "name": "Corrida 1 milha (volta)",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "the-chief",
+    "name": "The Chief",
+    "category": "heroes",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP · 5 ciclos de 3 min",
+    "summary": "5 ciclos de 3 minutos de AMRAP com 1 minuto de descanso. Máximo de rounds.",
+    "description": "5 ciclos de:\nAMRAP 3 minutos:\n• 3 Power Cleans — 61/43 kg (135/95 lb)\n• 6 Push-ups\n• 9 Air Squats\n\nDescanse 1 minuto entre ciclos. Registre o total de rounds.",
+    "scaling": "Scaled: 43/30 kg. Foundations: 30/20 kg e flexões inclinadas.",
+    "tip": "Tente manter o mesmo número de rounds em todos os ciclos.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 180
+    }
+  },
+  {
+    "id": "andi",
+    "name": "Andi",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "100 hang power snatches, 100 push presses, 100 SDHP e 100 front squats.",
+    "description": "For Time:\n• 100 Hang Power Snatches\n• 100 Push Presses\n• 100 Sumo Deadlift High Pulls\n• 100 Front Squats\n\nPeso: 29/20 kg (65/45 lb)",
+    "scaling": "Scaled: 20/15 kg. Foundations: reduza para 50 reps por movimento.",
+    "tip": "Quebre em séries pequenas desde o início; não vá até a falha no começo.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Hang Power Snatches",
+        "reps": 100
+      },
+      {
+        "name": "Push Presses",
+        "reps": 100
+      },
+      {
+        "name": "Sumo Deadlift High Pulls",
+        "reps": 100
+      },
+      {
+        "name": "Front Squats",
+        "reps": 100
+      }
+    ]
+  },
+  {
+    "id": "barbara-ann",
+    "name": "Barbara Ann",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de HSPU, deadlifts, sit-ups e double-unders com descanso.",
+    "description": "5 rounds, cada um for time:\n• 20 Handstand Push-ups\n• 30 Deadlifts — 61/43 kg (135/95 lb)\n• 40 Sit-ups\n• 50 Double-unders\n\nDescanse 3 minutos entre rounds.",
+    "scaling": "Scaled: HSPU com abmat/caixa e 43/30 kg. Foundations: 3 rounds.",
+    "tip": "Use o descanso para recuperar; mantenha o deadlift em séries seguras.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3000,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "HSPU",
+        "reps": 20
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 30
+      },
+      {
+        "name": "Sit-ups",
+        "reps": 40
+      },
+      {
+        "name": "Double-unders",
+        "reps": 50
+      }
+    ]
+  },
+  {
+    "id": "candy",
+    "name": "Candy",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de pull-ups, push-ups e air squats.",
+    "description": "5 rounds for time:\n• 20 Pull-ups\n• 40 Push-ups\n• 60 Air Squats",
+    "scaling": "Scaled: pull-ups com elástico e flexões inclinadas. Foundations: 3 rounds.",
+    "tip": "Gerencie as flexões em séries curtas para não queimar o ombro.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Pull-ups",
+        "reps": 20
+      },
+      {
+        "name": "Push-ups",
+        "reps": 40
+      },
+      {
+        "name": "Air Squats",
+        "reps": 60
+      }
+    ]
+  },
+  {
+    "id": "ellen",
+    "name": "Ellen",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "3 rounds de burpees, dumbbell snatches e dumbbell thrusters.",
+    "description": "3 rounds for time:\n• 20 Burpees\n• 21 Dumbbell Snatches (1 DB)\n• 12 Dumbbell Thrusters (2 DBs)\n\nPeso: 22,5/15 kg (50/35 lb)",
+    "scaling": "Scaled: 15/10 kg. Foundations: 2 rounds.",
+    "tip": "Alterne os braços no snatch e mantenha ritmo constante nos burpees.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1200,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 3,
+    "exercises": [
+      {
+        "name": "Burpees",
+        "reps": 20
+      },
+      {
+        "name": "DB Snatches",
+        "reps": 21
+      },
+      {
+        "name": "DB Thrusters",
+        "reps": 12
+      }
+    ]
+  },
+  {
+    "id": "ghd-annie",
+    "name": "GHD Annie",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 50-40-30-20-10",
+    "summary": "Annie com GHD sit-ups: double-unders e GHD sit-ups em escada descendente.",
+    "description": "For Time:\n50-40-30-20-10\n• Double-unders\n• GHD Sit-ups",
+    "scaling": "Scaled: sit-ups abmat no lugar de GHD. Foundations: 30-20-10.",
+    "tip": "Controle o ritmo no GHD para não superaquecer o core.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Double-unders",
+        "reps": 50
+      },
+      {
+        "name": "GHD Sit-ups",
+        "reps": 50
+      },
+      {
+        "name": "Double-unders",
+        "reps": 40
+      },
+      {
+        "name": "GHD Sit-ups",
+        "reps": 40
+      },
+      {
+        "name": "Double-unders",
+        "reps": 30
+      },
+      {
+        "name": "GHD Sit-ups",
+        "reps": 30
+      },
+      {
+        "name": "Double-unders",
+        "reps": 20
+      },
+      {
+        "name": "GHD Sit-ups",
+        "reps": 20
+      },
+      {
+        "name": "Double-unders",
+        "reps": 10
+      },
+      {
+        "name": "GHD Sit-ups",
+        "reps": 10
+      }
+    ]
+  },
+  {
+    "id": "grettel",
+    "name": "Grettel",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 10 rounds",
+    "summary": "10 rounds de 3 clean & jerks e 3 burpees over the bar.",
+    "description": "10 rounds for time:\n• 3 Clean & Jerks — 61/43 kg (135/95 lb)\n• 3 Burpees over the bar",
+    "scaling": "Scaled: 43/30 kg. Foundations: 7 rounds.",
+    "tip": "Movimento rápido e transições limpas; mantenha o ciclo do C&J eficiente.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": 10
+    },
+    "exerciseRounds": 10,
+    "exercises": [
+      {
+        "name": "Clean & Jerks",
+        "reps": 3
+      },
+      {
+        "name": "Burpees over the bar",
+        "reps": 3
+      }
+    ]
+  },
+  {
+    "id": "gwen",
+    "name": "Gwen",
+    "category": "girls",
+    "scoreType": "max_load",
+    "format": "For Load · 15-12-9",
+    "summary": "Clean & jerk para carga máxima: 15, depois 12, depois 9 reps touch-and-go.",
+    "description": "For Load:\nClean & Jerk 15-12-9 reps\n\nTouch-and-go apenas. Mesma carga em cada série. Descanse conforme necessário.",
+    "scaling": "Use carga que permita touch-and-go com técnica segura.",
+    "tip": "Escolha uma carga desafiadora mas consistente nas 3 séries.",
+    "timer": null
+  },
+  {
+    "id": "heavy-grace",
+    "name": "Heavy Grace",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 30 reps",
+    "summary": "Grace pesada: 30 clean & jerks com carga maior.",
+    "description": "For Time:\n• 30 Clean & Jerks\n\nRx: 102/70 kg (225/155 lb)",
+    "scaling": "Intermediate: 70/48 kg. Beginner: 34/25 kg.",
+    "tip": "Singles rápidos costumam ser mais eficientes que touch-and-go pesado.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Clean & Jerks",
+        "reps": 30
+      }
+    ]
+  },
+  {
+    "id": "hope",
+    "name": "Hope",
+    "category": "girls",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP por pontos · 3 rounds",
+    "summary": "3 rounds estilo Fight Gone Bad: burpees, power snatches, box jumps, thrusters e C2B.",
+    "description": "3 rounds (1 min por estação, 1 min descanso entre rounds):\n• Burpees\n• Power Snatches — 34/25 kg (75/55 lb)\n• Box Jumps — 60/50 cm\n• Thrusters — 34/25 kg (75/55 lb)\n• Chest-to-bar Pull-ups\n\nSome as reps para pontuação total.",
+    "scaling": "Scaled: pesos menores e pull-ups regulares/saltados.",
+    "tip": "Mantenha ritmo sustentável; não estoure no primeiro minuto.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 300
+    }
+  },
+  {
+    "id": "ingrid",
+    "name": "Ingrid",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 10 rounds",
+    "summary": "10 rounds de 3 snatches e 3 burpees over the bar.",
+    "description": "10 rounds for time:\n• 3 Snatches — 61/43 kg (135/95 lb)\n• 3 Burpees over the bar",
+    "scaling": "Scaled: 43/30 kg. Foundations: 7 rounds.",
+    "tip": "Snatches rápidos e consistentes; passo firme nos burpees.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": 10
+    },
+    "exerciseRounds": 10,
+    "exercises": [
+      {
+        "name": "Snatches",
+        "reps": 3
+      },
+      {
+        "name": "Burpees over the bar",
+        "reps": 3
+      }
+    ]
+  },
+  {
+    "id": "lane",
+    "name": "Lane",
+    "category": "girls",
+    "scoreType": "rounds_reps",
+    "format": "5 rounds por reps máximas",
+    "summary": "5 rounds para reps máximas de hang power snatches e HSPU.",
+    "description": "5 rounds for max reps:\n• Hang Power Snatches — ¾ do peso corporal\n• Handstand Push-ups\n\nDescanse conforme necessário entre rounds.",
+    "scaling": "Ajuste a carga para 50-60% do peso corporal se necessário.",
+    "tip": "Registre as reps de cada round; priorize técnica no snatch.",
+    "timer": null
+  },
+  {
+    "id": "lyla",
+    "name": "Lyla",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 10-1",
+    "summary": "10 a 1 de muscle-ups e clean & jerks com peso corporal.",
+    "description": "10-9-8-7-6-5-4-3-2-1 reps for time:\n• Muscle-ups\n• Clean & Jerks (peso corporal)",
+    "scaling": "Scaled: pull-ups/dips no lugar de muscle-ups e carga reduzida.",
+    "tip": "Quebre os muscle-ups cedo para evitar falhas.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "lynne",
+    "name": "Lynne",
+    "category": "girls",
+    "scoreType": "rounds_reps",
+    "format": "5 rounds por reps máximas",
+    "summary": "5 rounds para reps máximas de bench press (peso corporal) e pull-ups.",
+    "description": "5 rounds for max reps:\n• Bench Press (peso corporal)\n• Pull-ups\n\nDescanse conforme necessário entre rounds.",
+    "scaling": "Use 75% do peso corporal no supino se necessário.",
+    "tip": "Registre reps por round; não vá até a falha absoluta.",
+    "timer": null
+  },
+  {
+    "id": "maggie",
+    "name": "Maggie",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de HSPU, pull-ups e pistols alternados.",
+    "description": "5 rounds for time:\n• 20 Handstand Push-ups\n• 40 Pull-ups\n• 60 Single-leg Squats (alternando)",
+    "scaling": "Scaled: HSPU com caixa, pull-ups com elástico e pistols assistidos.",
+    "tip": "Quebre pull-ups e pistols em séries gerenciáveis.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3600,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "HSPU",
+        "reps": 20
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 40
+      },
+      {
+        "name": "Pistols alternados",
+        "reps": 60
+      }
+    ]
+  },
+  {
+    "id": "marguerita",
+    "name": "Marguerita",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 50 reps",
+    "summary": "50 reps de burpee, push-up, jumping jack, sit-up e handstand.",
+    "description": "For Time, 50 reps de cada:\n• Burpee\n• Push-up\n• Jumping Jack\n• Sit-up\n• Handstand",
+    "scaling": "Reduza reps para 30 ou 20 conforme necessário.",
+    "tip": "Mantenha ritmo constante; é um treino longo de volume.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3600,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Burpees",
+        "reps": 50
+      },
+      {
+        "name": "Push-ups",
+        "reps": 50
+      },
+      {
+        "name": "Jumping Jacks",
+        "reps": 50
+      },
+      {
+        "name": "Sit-ups",
+        "reps": 50
+      },
+      {
+        "name": "Handstands",
+        "reps": 50
+      }
+    ]
+  },
+  {
+    "id": "nasty-girls",
+    "name": "Nasty Girls",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "3 rounds de air squats, muscle-ups e hang power cleans.",
+    "description": "3 rounds for time:\n• 50 Air Squats\n• 7 Muscle-ups\n• 10 Hang Power Cleans — 61/43 kg (135/95 lb)",
+    "scaling": "Scaled: muscle-ups por pull-ups+dips e 43/30 kg.",
+    "tip": "Quebre os muscle-ups antes de falhar.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 3,
+    "exercises": [
+      {
+        "name": "Air Squats",
+        "reps": 50
+      },
+      {
+        "name": "Muscle-ups",
+        "reps": 7
+      },
+      {
+        "name": "Hang Power Cleans",
+        "reps": 10
+      }
+    ]
+  },
+  {
+    "id": "nasty-girls-v2",
+    "name": "Nasty Girls V2",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "Versão 2: pistols, muscle-ups e hang power cleans pesados.",
+    "description": "3 rounds for time:\n• 50 Alternating Pistols\n• 7 Muscle-ups\n• 10 Hang Power Cleans — 79/56 kg (175/125 lb)",
+    "scaling": "Scaled: pistols assistidos, C2B+dip e 61/43 kg.",
+    "tip": "Controle o equilíbrio nos pistols e mantenha singles no clean se necessário.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 3,
+    "exercises": [
+      {
+        "name": "Pistols alternados",
+        "reps": 50
+      },
+      {
+        "name": "Muscle-ups",
+        "reps": 7
+      },
+      {
+        "name": "Hang Power Cleans",
+        "reps": 10
+      }
+    ]
+  },
+  {
+    "id": "freestyle-diane",
+    "name": "Freestyle Diane",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 45-45",
+    "summary": "45 deadlifts e 45 HSPU em qualquer ordem/partição (freestyle).",
+    "description": "For Time:\n• 45 Deadlifts — 102/70 kg (225/155 lb)\n• 45 Handstand Push-ups\n\nComplete os reps em qualquer ordem e em qualquer série.",
+    "scaling": "Scaled: 70/48 kg e HSPU com abmat/caixa ou pike push-ups.",
+    "tip": "Divida os HSPU em séries pequenas desde cedo e alterne com deadlifts para poupar ombros.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Deadlifts",
+        "reps": 45
+      },
+      {
+        "name": "Handstand Push-ups",
+        "reps": 45
+      }
+    ]
+  },
+  {
+    "id": "ladder-nancy",
+    "name": "Ladder Nancy",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds (ladder)",
+    "summary": "Nancy em escada: 5 rounds de corrida + overhead squats com carga crescente.",
+    "description": "For Time:\n• 400 m Run\n• 5 Overhead Squats — 84/56 kg (185/125 lb)\n• 400 m Run\n• 10 Overhead Squats — 70/48 kg (155/105 lb)\n• 400 m Run\n• 15 Overhead Squats — 61/43 kg (135/95 lb)\n• 400 m Run\n• 20 Overhead Squats — 48/34 kg (105/75 lb)\n• 400 m Run\n• 25 Overhead Squats — 29/20 kg (65/45 lb)",
+    "scaling": "Scaled: reduza as cargas mantendo a escada. Foundations: use PVC/barra vazia.",
+    "tip": "A carga diminui conforme as reps aumentam; ajuste o cinto/respiração na corrida.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1500,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "OHS 84/56 kg",
+        "reps": 5
+      },
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "OHS 70/48 kg",
+        "reps": 10
+      },
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "OHS 61/43 kg",
+        "reps": 15
+      },
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "OHS 48/34 kg",
+        "reps": 20
+      },
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "OHS 29/20 kg",
+        "reps": 25
+      }
+    ]
+  },
+  {
+    "id": "partner-kelly",
+    "name": "Partner Kelly",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds (dupla)",
+    "summary": "Kelly em dupla: 5 rounds de corrida, box jumps e wall balls.",
+    "description": "5 rounds for time with a partner:\n• 400 m Run (juntos)\n• 30 Box Jumps — 60/50 cm (24/20 in)\n• 30 Wall-ball Shots — 9/6 kg (20/14 lb)\n\nParceiros dividem os box jumps e wall balls como quiserem. Corram juntos.",
+    "scaling": "Scaled: 50/40 cm e 6/4 kg. Foundations: 3 rounds.",
+    "tip": "Combine divisões antes (ex.: 15/15) e mantenha transições rápidas.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Corrida 400 m (juntos)",
+        "reps": 1
+      },
+      {
+        "name": "Box Jumps",
+        "reps": 30
+      },
+      {
+        "name": "Wall Balls",
+        "reps": 30
+      }
+    ]
+  },
+  {
+    "id": "power-amanda",
+    "name": "Power Amanda",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 9-7-5",
+    "summary": "Amanda com power snatch: 9-7-5 de muscle-ups e power snatches.",
+    "description": "9-7-5 reps for time of:\n• Ring Muscle-ups\n• Power Snatches — 61/43 kg (135/95 lb)",
+    "scaling": "Scaled: pull-ups/dips ou muscle-ups baixos e 43/30 kg.",
+    "tip": "Singles rápidos no power snatch; quebre os muscle-ups antes de falhar.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 720,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Muscle-ups",
+        "reps": 9
+      },
+      {
+        "name": "Power Snatches",
+        "reps": 9
+      },
+      {
+        "name": "Muscle-ups",
+        "reps": 7
+      },
+      {
+        "name": "Power Snatches",
+        "reps": 7
+      },
+      {
+        "name": "Muscle-ups",
+        "reps": 5
+      },
+      {
+        "name": "Power Snatches",
+        "reps": 5
+      }
+    ]
+  },
+  {
+    "id": "strict-elizabeth",
+    "name": "Strict Elizabeth",
+    "category": "girls",
+    "scoreType": "time",
+    "format": "For Time · 21-15-9",
+    "summary": "Elizabeth estrita: 21-15-9 de squat cleans e strict ring dips.",
+    "description": "21-15-9 reps for time of:\n• Squat Cleans — 61/43 kg (135/95 lb)\n• Strict Ring Dips",
+    "scaling": "Scaled: 43/30 kg e dips com elástico/caixa.",
+    "tip": "Os dips estritos cansam rápido; use séries curtas e descanso controlado.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 900,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Squat Cleans",
+        "reps": 21
+      },
+      {
+        "name": "Strict Ring Dips",
+        "reps": 21
+      },
+      {
+        "name": "Squat Cleans",
+        "reps": 15
+      },
+      {
+        "name": "Strict Ring Dips",
+        "reps": 15
+      },
+      {
+        "name": "Squat Cleans",
+        "reps": 9
+      },
+      {
+        "name": "Strict Ring Dips",
+        "reps": 9
+      }
+    ]
+  },
+  {
+    "id": "time-priority-angie",
+    "name": "Time Priority Angie",
+    "category": "girls",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP reps · 12 min (3 min por movimento)",
+    "summary": "Angie por tempo: máximo de reps em 3 min de cada movimento.",
+    "description": "For reps (3:00 em cada estação):\n• Pull-ups\n• Push-ups\n• Sit-ups\n• Air Squats\n\nRegistre o total de reps.",
+    "scaling": "Scaled: pull-ups com elástico e flexões inclinadas.",
+    "tip": "Paceie cada janela de 3 minutos; não estoure no primeiro movimento.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 720
+    }
+  },
+  {
+    "id": "mr-joshua",
+    "name": "Mr. Joshua",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de corrida, GHD sit-ups e deadlifts pesados. Em memória de Joshua T. Harris.",
+    "description": "5 rounds for time:\n• 400 m Run\n• 30 GHD Sit-ups\n• 15 Deadlifts — 113/79 kg (250/175 lb)",
+    "scaling": "Scaled: sit-ups abmat e 84/61 kg. Foundations: 3 rounds com 200 m.",
+    "tip": "Proteja a lombar no GHD e quebre os deadlifts pesados em séries curtas.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Corrida 400 m (volta)",
+        "reps": 1
+      },
+      {
+        "name": "GHD Sit-ups",
+        "reps": 30
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 15
+      }
+    ]
+  },
+  {
+    "id": "abbate",
+    "name": "Abbate",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "Corridas e clean & jerks. Em memória de Matthew Abbate.",
+    "description": "For Time:\n• 1 mile Run\n• 21 Clean & Jerks — 70/48 kg (155/105 lb)\n• 800 m Run\n• 21 Clean & Jerks — 70/48 kg (155/105 lb)\n• 1 mile Run",
+    "scaling": "Scaled: 52/38 kg. Foundations: reduza corridas para 800/400/800 m.",
+    "tip": "Paceie as corridas; singles consistentes no clean & jerk.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2700,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Corrida 1 milha",
+        "reps": 1
+      },
+      {
+        "name": "Clean & Jerks",
+        "reps": 21
+      },
+      {
+        "name": "Corrida 800 m",
+        "reps": 1
+      },
+      {
+        "name": "Clean & Jerks",
+        "reps": 21
+      },
+      {
+        "name": "Corrida 1 milha",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "arnie",
+    "name": "Arnie",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time (1 kettlebell)",
+    "summary": "Turkish get-ups, swings e overhead squats com um kettlebell. Em memória de Arnaldo Quinones.",
+    "description": "With a single kettlebell, for time:\n• 21 Turkish Get-ups, right arm\n• 50 Kettlebell Swings\n• 21 Overhead Squats, left arm\n• 50 Kettlebell Swings\n• 21 Overhead Squats, right arm\n• 50 Kettlebell Swings\n• 21 Turkish Get-ups, left arm\n\nPeso sugerido: 24/16 kg",
+    "scaling": "Scaled: 16/12 kg. Foundations: reduza reps pela metade.",
+    "tip": "Movimento controlado no TGU; mantenha o ombro estável no OHS.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "blake",
+    "name": "Blake",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 4 rounds",
+    "summary": "4 rounds de lunges, box jumps, wall balls e HSPU. Em memória de Blake McClung.",
+    "description": "4 rounds for time:\n• 100 ft Overhead Walking Lunges — 20/15 kg plate (45/25 lb)\n• 30 Box Jumps — 60/50 cm (24/20 in)\n• 20 Wall-ball Shots — 9/6 kg (20/14 lb)\n• 10 Handstand Push-ups",
+    "scaling": "Scaled: lunges sem peso overhead, 50/40 cm e HSPU com abmat.",
+    "tip": "Quebre os lunges em trechos curtos; respire nos wall balls.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 4
+    },
+    "exerciseRounds": 4,
+    "exercises": [
+      {
+        "name": "OH Walking Lunges (passos)",
+        "reps": 20
+      },
+      {
+        "name": "Box Jumps",
+        "reps": 30
+      },
+      {
+        "name": "Wall Balls",
+        "reps": 20
+      },
+      {
+        "name": "HSPU",
+        "reps": 10
+      }
+    ]
+  },
+  {
+    "id": "bradley",
+    "name": "Bradley",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 10 rounds",
+    "summary": "10 rounds de sprints, pull-ups e burpees. Em memória de Bradley R. Smith.",
+    "description": "10 rounds for time:\n• Sprint 100 m\n• 10 Pull-ups\n• Sprint 100 m\n• 10 Burpees\n• Rest 30 seconds",
+    "scaling": "Scaled: pull-ups com elástico e 5 burpees. Foundations: 6 rounds.",
+    "tip": "Mantenha ritmo consistente; use o descanso de 30s de verdade.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": 10
+    },
+    "exerciseRounds": 10,
+    "exercises": [
+      {
+        "name": "Sprint 100 m",
+        "reps": 1
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 10
+      },
+      {
+        "name": "Sprint 100 m",
+        "reps": 1
+      },
+      {
+        "name": "Burpees",
+        "reps": 10
+      }
+    ]
+  },
+  {
+    "id": "brenton",
+    "name": "Brenton",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de bear crawl e broad jumps com burpees. Em memória de Brenton Oakes.",
+    "description": "5 rounds for time:\n• Bear Crawl 100 ft\n• Standing Broad Jump 100 ft (faça 3 burpees a cada 5 broad jumps)",
+    "scaling": "Scaled: reduza distância para 50 ft. Foundations: 3 rounds.",
+    "tip": "Paceie o bear crawl para não queimar ombros antes dos saltos.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Bear Crawl 100 ft",
+        "reps": 1
+      },
+      {
+        "name": "Broad Jumps (sequência)",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "bulger",
+    "name": "Bulger",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 10 rounds",
+    "summary": "10 rounds de corrida, C2B, front squats e HSPU. Em memória de Matthew Bulger.",
+    "description": "10 rounds for time:\n• 150 m Run\n• 7 Chest-to-bar Pull-ups\n• 7 Front Squats — 61/43 kg (135/95 lb)\n• 7 Handstand Push-ups",
+    "scaling": "Scaled: pull-ups regulares, 43/30 kg e HSPU com abmat.",
+    "tip": "Rounds curtos — mantenha transições rápidas e sem pausas longas.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 10
+    },
+    "exerciseRounds": 10,
+    "exercises": [
+      {
+        "name": "Corrida 150 m",
+        "reps": 1
+      },
+      {
+        "name": "C2B Pull-ups",
+        "reps": 7
+      },
+      {
+        "name": "Front Squats",
+        "reps": 7
+      },
+      {
+        "name": "HSPU",
+        "reps": 7
+      }
+    ]
+  },
+  {
+    "id": "coe",
+    "name": "Coe",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 10 rounds",
+    "summary": "10 rounds de thrusters e ring push-ups. Em memória de H. Coe.",
+    "description": "10 rounds for time:\n• 10 Thrusters — 43/30 kg (95/65 lb)\n• 10 Ring Push-ups",
+    "scaling": "Scaled: 30/20 kg e push-ups no chão. Foundations: 7 rounds.",
+    "tip": "Mantenha séries sem quebrar quando possível; controle a descida no ring push-up.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": 10
+    },
+    "exerciseRounds": 10,
+    "exercises": [
+      {
+        "name": "Thrusters",
+        "reps": 10
+      },
+      {
+        "name": "Ring Push-ups",
+        "reps": 10
+      }
+    ]
+  },
+  {
+    "id": "collin",
+    "name": "Collin",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 6 rounds",
+    "summary": "6 rounds de sandbag carry, push press, box jumps e SDHP. Em memória de Collin.",
+    "description": "6 rounds for time:\n• 400 m Sandbag Carry — 23/16 kg (50/35 lb)\n• 12 Push Presses — 52/35 kg (115/75 lb)\n• 12 Box Jumps — 60/50 cm (24/20 in)\n• 12 Sumo Deadlift High Pulls — 52/35 kg (115/75 lb)",
+    "scaling": "Scaled: reduza carga do sandbag/barra e box step-ups.",
+    "tip": "Segure o sandbag firme e respire pelo nariz quando der na corrida.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3000,
+      "targetRounds": 6
+    },
+    "exerciseRounds": 6,
+    "exercises": [
+      {
+        "name": "Sandbag Carry 400 m",
+        "reps": 1
+      },
+      {
+        "name": "Push Presses",
+        "reps": 12
+      },
+      {
+        "name": "Box Jumps",
+        "reps": 12
+      },
+      {
+        "name": "SDHP",
+        "reps": 12
+      }
+    ]
+  },
+  {
+    "id": "daniel",
+    "name": "Daniel",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "Pull-ups, corridas e thrusters. Em memória de Daniel Crabtree.",
+    "description": "For Time:\n• 50 Pull-ups\n• 400 m Run\n• 21 Thrusters — 43/30 kg (95/65 lb)\n• 800 m Run\n• 21 Thrusters — 43/30 kg (95/65 lb)\n• 400 m Run\n• 50 Pull-ups",
+    "scaling": "Scaled: pull-ups com elástico e 30/20 kg. Foundations: reduza reps pela metade.",
+    "tip": "Quebre os pull-ups em séries pequenas para proteger o grip para o final.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Pull-ups",
+        "reps": 50
+      },
+      {
+        "name": "Corrida 400 m",
+        "reps": 1
+      },
+      {
+        "name": "Thrusters",
+        "reps": 21
+      },
+      {
+        "name": "Corrida 800 m",
+        "reps": 1
+      },
+      {
+        "name": "Thrusters",
+        "reps": 21
+      },
+      {
+        "name": "Corrida 400 m",
+        "reps": 1
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 50
+      }
+    ]
+  },
+  {
+    "id": "donny",
+    "name": "Donny",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 21-15-9-9-15-21",
+    "summary": "Deadlifts e burpees em escada dupla. Em memória de Donald Takayama.",
+    "description": "21-15-9-9-15-21 reps for time of:\n• Deadlifts — 102/70 kg (225/155 lb)\n• Burpees",
+    "scaling": "Scaled: 70/48 kg. Foundations: 15-12-9-9-12-15.",
+    "tip": "Ritmo constante nos burpees; mantenha a lombar neutra no deadlift.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Deadlifts",
+        "reps": 21
+      },
+      {
+        "name": "Burpees",
+        "reps": 21
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 15
+      },
+      {
+        "name": "Burpees",
+        "reps": 15
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 9
+      },
+      {
+        "name": "Burpees",
+        "reps": 9
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 9
+      },
+      {
+        "name": "Burpees",
+        "reps": 9
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 15
+      },
+      {
+        "name": "Burpees",
+        "reps": 15
+      },
+      {
+        "name": "Deadlifts",
+        "reps": 21
+      },
+      {
+        "name": "Burpees",
+        "reps": 21
+      }
+    ]
+  },
+  {
+    "id": "griff",
+    "name": "Griff",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "Corrida para frente e para trás. Em memória de Travis L. Griffin.",
+    "description": "For Time:\n• Run 800 m\n• Run 400 m backwards\n• Run 800 m\n• Run 400 m backwards",
+    "scaling": "Scaled: reduza para 400/200/400/200 m.",
+    "tip": "Passos curtos e controlados na corrida de costas para proteger joelhos.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1500,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "hammer",
+    "name": "Hammer",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds (c/descanso)",
+    "summary": "5 rounds de power clean, front squat, jerk e pull-ups. Em memória de Daniel Ellsworth.",
+    "description": "5 rounds, each for time, of:\n• 5 Power Cleans — 61/43 kg (135/95 lb)\n• 10 Front Squats — 61/43 kg (135/95 lb)\n• 5 Jerks — 61/43 kg (135/95 lb)\n• 20 Pull-ups\n\nRest 90 seconds between rounds.",
+    "scaling": "Scaled: 43/30 kg e pull-ups com elástico.",
+    "tip": "Faça os cleans e jerks em singles rápidos; use o descanso de 90s.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Power Cleans",
+        "reps": 5
+      },
+      {
+        "name": "Front Squats",
+        "reps": 10
+      },
+      {
+        "name": "Jerks",
+        "reps": 5
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 20
+      }
+    ]
+  },
+  {
+    "id": "hansen",
+    "name": "Hansen",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de KB swings, burpees e GHD sit-ups. Em memória de Daniel Hansen.",
+    "description": "5 rounds for time:\n• 30 Kettlebell Swings — 32/24 kg (2/1.5 pood)\n• 30 Burpees\n• 30 GHD Sit-ups",
+    "scaling": "Scaled: 24/16 kg e sit-ups abmat. Foundations: 3 rounds de 15 reps.",
+    "tip": "Paceie os burpees; quebre GHD em séries para evitar câimbra.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "KB Swings",
+        "reps": 30
+      },
+      {
+        "name": "Burpees",
+        "reps": 30
+      },
+      {
+        "name": "GHD Sit-ups",
+        "reps": 30
+      }
+    ]
+  },
+  {
+    "id": "helton",
+    "name": "Helton",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "3 rounds de corrida, dumbbell squat cleans e burpees. Em memória de David Helton.",
+    "description": "3 rounds for time:\n• 800 m Run\n• 30 Dumbbell Squat Cleans — 2x22,5/15 kg (50/35 lb)\n• 30 Burpees",
+    "scaling": "Scaled: 2x15/10 kg. Foundations: 2 rounds com 400 m.",
+    "tip": "Mantenha os dumbbell cleans suaves e contínuos; respire na corrida.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 3,
+    "exercises": [
+      {
+        "name": "Corrida 800 m",
+        "reps": 1
+      },
+      {
+        "name": "DB Squat Cleans",
+        "reps": 30
+      },
+      {
+        "name": "Burpees",
+        "reps": 30
+      }
+    ]
+  },
+  {
+    "id": "jack",
+    "name": "Jack",
+    "category": "heroes",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "20 min AMRAP de push press, KB swings e box jumps. Em memória de Jack M. Martin III.",
+    "description": "AMRAP 20 minutes:\n• 10 Push Presses — 52/35 kg (115/80 lb)\n• 10 Kettlebell Swings — 24/16 kg (1.5/1 pood)\n• 10 Box Jumps — 60/50 cm (24/20 in)",
+    "scaling": "Scaled: 35/25 kg, 16/12 kg e step-ups.",
+    "tip": "Ritmo sustentável; mantenha as 10 reps sem quebrar sempre que possível.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    }
+  },
+  {
+    "id": "jag-28",
+    "name": "Jag 28",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "Corrida, KB swings, strict pull-ups e KB clean & jerks. Em memória de Mark Alan Carter.",
+    "description": "For Time:\n• 800 m Run\n• 28 Kettlebell Swings — 32/24 kg (2/1.5 pood)\n• 28 Strict Pull-ups\n• 28 Kettlebell Clean & Jerks — 32/24 kg (cada braço, total 28)\n• 28 Strict Pull-ups\n• 800 m Run",
+    "scaling": "Scaled: 24/16 kg e pull-ups com elástico/banded.",
+    "tip": "Divida os pull-ups estritos cedo; use o balanço mínimo.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": null
+    },
+    "exerciseRounds": 1,
+    "exercises": [
+      {
+        "name": "Corrida 800 m",
+        "reps": 1
+      },
+      {
+        "name": "KB Swings",
+        "reps": 28
+      },
+      {
+        "name": "Strict Pull-ups",
+        "reps": 28
+      },
+      {
+        "name": "KB Clean & Jerks",
+        "reps": 28
+      },
+      {
+        "name": "Strict Pull-ups",
+        "reps": 28
+      },
+      {
+        "name": "Corrida 800 m",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "luce",
+    "name": "Luce",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 3 rounds",
+    "summary": "3 rounds com colete: corrida, muscle-ups e agachamentos. Em memória de Ronald Luce.",
+    "description": "Wearing a weight vest (9/6 kg), 3 rounds for time:\n• 1,000 m Run\n• 10 Muscle-ups\n• 100 Air Squats",
+    "scaling": "Scaled: sem colete, pull-ups+dips no lugar de muscle-ups.",
+    "tip": "Paceie os agachamentos em séries; guarde grip para muscle-ups.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3000,
+      "targetRounds": 3
+    },
+    "exerciseRounds": 3,
+    "exercises": [
+      {
+        "name": "Corrida 1.000 m",
+        "reps": 1
+      },
+      {
+        "name": "Muscle-ups",
+        "reps": 10
+      },
+      {
+        "name": "Air Squats",
+        "reps": 100
+      }
+    ]
+  },
+  {
+    "id": "moore",
+    "name": "Moore",
+    "category": "heroes",
+    "scoreType": "rounds_reps",
+    "format": "AMRAP 20 min",
+    "summary": "20 min AMRAP de rope climb, corrida e HSPU máx. Em memória de Scott Moore.",
+    "description": "AMRAP 20 minutes:\n• 1 Rope Climb (15 ft)\n• 400 m Run\n• Max-rep Handstand Push-ups\n\nPontuação: total de HSPU.",
+    "scaling": "Scaled: rope climb deitado/assistida e HSPU com abmat.",
+    "tip": "Corra em ritmo controlado para ter ombro nos HSPU.",
+    "timer": {
+      "mode": "amrap",
+      "amrapSeconds": 1200
+    }
+  },
+  {
+    "id": "paul",
+    "name": "Paul",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de double-unders, T2B e overhead walk. Em memória de Paul.",
+    "description": "5 rounds for time:\n• 50 Double-unders\n• 35 Knees-to-elbows\n• 20 yd Overhead Walk — 84/61 kg (185/135 lb)",
+    "scaling": "Scaled: 3:1 single-unders, knees-to-chest e 52/35 kg.",
+    "tip": "Quebre os T2B em séries pequenas para preservar o grip.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2400,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Double-unders",
+        "reps": 50
+      },
+      {
+        "name": "Knees-to-elbows",
+        "reps": 35
+      },
+      {
+        "name": "Overhead Walk 20 yd",
+        "reps": 1
+      }
+    ]
+  },
+  {
+    "id": "roy",
+    "name": "Roy",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 5 rounds",
+    "summary": "5 rounds de deadlifts, box jumps e pull-ups. Em memória de Roy.",
+    "description": "5 rounds for time:\n• 15 Deadlifts — 102/70 kg (225/155 lb)\n• 20 Box Jumps — 60/50 cm (24/20 in)\n• 25 Pull-ups",
+    "scaling": "Scaled: 70/48 kg, step-ups e pull-ups com elástico.",
+    "tip": "Gerencie o grip entre deadlifts e pull-ups.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2100,
+      "targetRounds": 5
+    },
+    "exerciseRounds": 5,
+    "exercises": [
+      {
+        "name": "Deadlifts",
+        "reps": 15
+      },
+      {
+        "name": "Box Jumps",
+        "reps": 20
+      },
+      {
+        "name": "Pull-ups",
+        "reps": 25
+      }
+    ]
+  },
+  {
+    "id": "schmalls",
+    "name": "Schmalls",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time",
+    "summary": "Corrida, depois 2 rounds de burpees, pull-ups, KB swings e corrida. Em memória de Justin Schmalls.",
+    "description": "For Time:\n• 800 m Run\n\nThen 2 rounds of:\n• 50 Burpees\n• 40 Pull-ups\n• 30 Kettlebell Swings — 24/16 kg (1.5/1 pood)\n• 20 m Handstand Walk\n\nThen:\n• 800 m Run",
+    "scaling": "Scaled: pull-ups com elástico, 16/12 kg e bear crawl no lugar de HS walk.",
+    "tip": "Divida pull-ups e burpees em blocos; não corra forte demais no início.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 2700,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "stephen",
+    "name": "Stephen",
+    "category": "heroes",
+    "scoreType": "time",
+    "format": "For Time · 30-25-20-15-10-5",
+    "summary": "GHD sit-ups, back extensions, knees-to-elbows e stiff-leg deadlift. Em memória de Stephen.",
+    "description": "30-25-20-15-10-5 reps for time of:\n• GHD Sit-ups\n• Back Extensions\n• Knees-to-elbows\n• Stiff-legged Deadlift — 43/30 kg (95/65 lb)",
+    "scaling": "Scaled: sit-ups abmat, good mornings e 30/20 kg.",
+    "tip": "Controle o volume de GHD se não estiver acostumado para evitar rabdo.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 1800,
+      "targetRounds": null
+    }
+  },
+  {
+    "id": "12-days-of-christmas",
+    "name": "12 Days of Christmas",
+    "category": "other",
+    "scoreType": "time",
+    "format": "For Time · estilo \"música\"",
+    "summary": "WOD natalino no estilo da música: 1, depois 2-1, depois 3-2-1... até 12.",
+    "description": "For Time (como a música \"12 Days of Christmas\"):\n1. Wall Walk\n2. Toes-to-Bar\n3. Push-ups\n4. Box Jumps — 60/50 cm\n5. Burpees\n6. Sit-ups\n7. Kettlebell Swings — 24/16 kg\n8. Lunges (alternados)\n9. Air Squats\n10. Wall Balls — 9/6 kg\n11. Pull-ups\n12. Thrusters — 43/30 kg\n\nExecute na ordem da música: round 1 = 1; round 2 = 2+1; round 3 = 3+2+1; ...; round 12 = 12+11+...+1.",
+    "scaling": "Scaled: reduza cargas, use step-ups e movimentos de escala (joelhos no push-up, ring rows).",
+    "tip": "Paceie desde o início — o volume cresce rápido. Guarde ombro para wall walks e thrusters.",
+    "timer": {
+      "mode": "fortime",
+      "forTimeCapSeconds": 3600,
+      "targetRounds": 12
+    }
+  }
+]

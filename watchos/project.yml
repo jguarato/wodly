@@ -1,0 +1,25 @@
+name: FORJAWatch
+options:
+  bundleIdPrefix: com.forja
+  deploymentTarget:
+    watchOS: "10.0"
+  createIntermediateGroups: true
+targets:
+  FORJAWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - path: FORJAWatch
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.forja.app.watchkitapp
+        PRODUCT_NAME: FORJA
+        MARKETING_VERSION: "1.0.0"
+        CURRENT_PROJECT_VERSION: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_WKApplication: YES
+        INFOPLIST_KEY_WKWatchOnly: YES
+        INFOPLIST_KEY_CFBundleDisplayName: FORJA
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "4"
+        CODE_SIGN_STYLE: Automatic
