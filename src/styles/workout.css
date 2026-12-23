@@ -241,6 +241,9 @@
   gap: 16px;
   min-height: 0;
 }
+.workout-grid:has(> :only-child) {
+  grid-template-columns: 1fr;
+}
 
 .stage-card {
   position: relative;
@@ -690,6 +693,9 @@
     grid-template-columns: 1fr;
     grid-template-rows: minmax(190px, 0.82fr) minmax(230px, 1.18fr);
     gap: 10px;
+  }
+  .workout-grid:has(> :only-child) {
+    grid-template-rows: auto;
   }
   .stage-card {
     border-radius: 22px;
@@ -1506,6 +1512,9 @@
 .w-checklist-btn {
   display: none;
   position: relative;
+}
+.workout-inline-checklist {
+  margin-top: 6px;
 }
 
 @media (orientation: landscape) and (max-height: 620px) {

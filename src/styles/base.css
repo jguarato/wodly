@@ -1287,6 +1287,7 @@ select.text-input {
   display: flex;
   align-items: flex-start;
   gap: 10px;
+  margin-top: 10px;
   padding: 12px 14px;
   border-radius: 12px;
   background: rgba(92, 150, 255, 0.07);

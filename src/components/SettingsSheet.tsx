@@ -156,12 +156,12 @@ export function SettingsSheet() {
             >
               <Download size={16} /> Exportar
             </button>
-            <label className="btn btn-outline btn-sm backup-import-label">
+            <label className="btn btn-outline btn-sm backup-import-label" style={{ position: 'relative', overflow: 'hidden' }}>
               <Upload size={16} /> Importar
               <input
                 type="file"
-                accept="*/*,.json,application/json"
-                className="sr-only"
+                accept="application/json,.json,application/octet-stream,text/plain,*/*"
+                style={{ position: 'absolute', inset: 0, opacity: 0.001, width: '100%', height: '100%', cursor: 'pointer' }}
                 onChange={async (e) => {
                   const file = e.target.files?.[0];
                   e.target.value = '';
